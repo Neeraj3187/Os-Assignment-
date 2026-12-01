@@ -1,10 +1,10 @@
 # SIM-OS: Integrated Operating System Resource Management Simulator
 
-**Student Name:** Jony Gautam
+**Student Name:** Neeraj Joshi
 
-**Roll Number:** 2401010032
+**Roll Number:** 2401010044
 
-**Course:** B.Tech Computer Science and Engineering (Sec B)  
+**Course:** B.Tech Computer Science and Engineering (Sec D)  
 
 **Academic Subject:** Operating Systems Laboratory – Capstone Project (100 Marks)  
 

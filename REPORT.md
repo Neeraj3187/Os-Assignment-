@@ -1,10 +1,10 @@
 # Capstone Project Report: SIM-OS
 ## Design and Implementation of an Integrated Operating System Resource Management Simulator
 
-**Course:** B.Tech Computer Science and Engineering (Section B)  
+**Course:** B.Tech Computer Science and Engineering (Section D)  
 **Subject:** Operating Systems Laboratory Capstone  
-**Student Name:** Jony Gautam  
-**Roll Number:** 2401010032  
+**Student Name:** Neeraj Joshi  
+**Roll Number:** 2401010044  
 **Academic Term:** 2026-2027  
 **Evaluation Weight:** 100 Marks  
 

@@ -1,0 +1,14 @@
+2026-11-30 15:57:10,093 - [SimOS] [INFO] (scheduler.py:139) - FCFS executed: 5 processes, Total Time: 28, Avg WT: 11.40
+2026-11-30 15:57:10,095 - [SimOS] [INFO] (scheduler.py:182) - SJF Non-Preemptive executed: Avg WT: 8.20
+2026-11-30 15:57:10,096 - [SimOS] [INFO] (scheduler.py:235) - SRTF executed: Avg WT: 6.60
+2026-11-30 15:57:10,096 - [SimOS] [INFO] (scheduler.py:275) - Priority Non-Preemptive executed: Avg WT: 10.60
+2026-11-30 15:57:10,096 - [SimOS] [INFO] (scheduler.py:327) - Priority Preemptive executed: Avg WT: 9.60
+2026-11-30 15:57:10,097 - [SimOS] [INFO] (scheduler.py:396) - Round Robin (Q=2) executed: Avg WT: 13.00
+2026-11-30 15:57:10,097 - [SimOS] [INFO] (scheduler.py:396) - Round Robin (Q=4) executed: Avg WT: 13.00
+2026-12-01 09:34:19,007 - [SimOS] [INFO] (scheduler.py:139) - FCFS executed: 5 processes, Total Time: 28, Avg WT: 11.40
+2026-12-01 09:34:19,008 - [SimOS] [INFO] (scheduler.py:182) - SJF Non-Preemptive executed: Avg WT: 8.20
+2026-12-01 09:34:19,009 - [SimOS] [INFO] (scheduler.py:235) - SRTF executed: Avg WT: 6.60
+2026-12-01 09:34:19,009 - [SimOS] [INFO] (scheduler.py:275) - Priority Non-Preemptive executed: Avg WT: 10.60
+2026-12-01 09:34:19,009 - [SimOS] [INFO] (scheduler.py:327) - Priority Preemptive executed: Avg WT: 9.60
+2026-12-01 09:34:19,010 - [SimOS] [INFO] (scheduler.py:396) - Round Robin (Q=2) executed: Avg WT: 13.00
+2026-12-01 09:34:19,010 - [SimOS] [INFO] (scheduler.py:396) - Round Robin (Q=4) executed: Avg WT: 13.00

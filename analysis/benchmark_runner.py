@@ -194,7 +194,7 @@ class BenchmarkRunner:
 
         report_lines = [
             "# SIM-OS Comprehensive Benchmark & Performance Report",
-            "**Author:** Jony Gautam (2401010032)  ",
+            "**Author:** Neeraj Joshi (2401010044)  ",
             "**System:** Integrated Python-and-Bash OS Resource Management Simulator\n",
             "---",
             "## 1. CPU Scheduling Performance Comparison\n",
